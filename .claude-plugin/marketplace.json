@@ -1,0 +1,13 @@
+{
+  "name": "and082-claude-plugins",
+  "owner": {
+    "name": "and082 llc"
+  },
+  "plugins": [
+    {
+      "name": "xd-spec",
+      "source": "./plugins/xd-spec",
+      "description": "Adobe XD AGC ファイルからコーディング仕様書を生成し、DOM との差分を照合するスキル"
+    }
+  ]
+}

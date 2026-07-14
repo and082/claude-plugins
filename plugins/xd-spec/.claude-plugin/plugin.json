@@ -1,0 +1,19 @@
+{
+  "name": "xd-spec",
+  "version": "1.0.0",
+  "description": "Adobe XD のAGCファイルからCSSコーディング仕様書を生成し、実装後のDOMとピクセル単位で照合するスキル。カンプ通りの実装を数値根拠をもって担保する。",
+  "author": {
+    "name": "and082 llc"
+  },
+  "license": "MIT",
+  "keywords": [
+    "adobe-xd",
+    "agc",
+    "css",
+    "pixel-perfect",
+    "design-spec",
+    "dom-verification",
+    "wordpress",
+    "coding"
+  ]
+}
